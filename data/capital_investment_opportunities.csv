@@ -1,0 +1,5 @@
+project_id,project_name,resort_id,strategy,initial_capex,added_spaces,annual_operating_cost,life_years,description
+AS-PARK-EXP,Alpine Summit parking expansion,AS,Expansion,8200000,650,950000,25,Adds paved spaces; environmental mitigation included
+TV-RESERVE,Timber Valley reservations,TV,Reservations,620000,0,260000,7,Digital reservation and enforcement program
+PC-SHUTTLE,Pinecrest shuttle expansion,PC,Shuttle,1450000,0,510000,10,"Adds buses, park-and-ride agreements and dispatch"
+AS-INTEGRATED,Alpine Summit integrated access,AS,Integrated,2100000,0,840000,8,"Reservations, dynamic price, shuttle and signage"

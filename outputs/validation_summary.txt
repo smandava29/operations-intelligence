@@ -1,0 +1,6 @@
+PASS
+Calendar: 1,096 daily records (2023–2025)
+Operational data: 3,288 resort-day records per daily fact table
+Parking arrivals do not exceed space capacity
+Financial revenue and annual aggregates are non-negative
+Excel model contains formula-driven projection and appraisal tabs
